@@ -1,29 +1,31 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="About Me - Portfolio">
-    <title>About - Portfolio</title>
+    <meta name="description" content="About Sudarshan Lande - Aspiring Full Stack Web Developer">
+    <title>About Me - Sudarshan Lande Portfolio</title>
     <link rel="stylesheet" href="css/styles.css">
 </head>
 
 <body>
+
     <!-- Navigation -->
-    <nav class="navbar">
+    <nav class="navbar" aria-label="Main navigation">
         <div class="container">
             <div class="nav-brand">
                 <a href="index.html">Portfolio</a>
             </div>
-            <button class="nav-toggle" aria-label="Toggle navigation">
+
+            <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
                 <span></span>
                 <span></span>
                 <span></span>
             </button>
+
             <ul class="nav-menu">
                 <li><a href="index.html">Home</a></li>
-                <li><a href="about.html" class="active">About</a></li>
+                <li><a href="about.html" class="active" aria-current="page">About</a></li>
                 <li><a href="skills.html">Skills</a></li>
                 <li><a href="projects.html">Projects</a></li>
                 <li><a href="contact.html">Contact</a></li>
@@ -31,67 +33,105 @@
         </div>
     </nav>
 
-    <!-- About Section -->
-    <section class="page-header">
-        <div class="container">
-            <h1>About Me</h1>
-            <p>Get to know more about my journey and passion</p>
-        </div>
-    </section>
+    <!-- Main content starts here -->
+    <main>
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <h1>About Me</h1>
+                <p>Get to know more about my journey and passion</p>
+            </div>
+        </section>
 
-    <section class="about-content">
-        <div class="container">
-            <div class="about-grid">
-                <div class="about-text">
-                    <h2 id="aboutName">hello </h2>
-                    <h3 id="aboutTitle">Full hello Stack Developer</h3>
-                    <div id="aboutBio">
-                        <p>Loading...</p>
+        <!-- About Content -->
+        <section class="about-content">
+            <div class="container">
+                <div class="about-grid">
+                    <!-- Personal introduction -->
+                    <article class="about-text">
+                        <h2 id="aboutName">Hi, I'm Sudarshan Lande</h2>
+                        <h3 id="aboutTitle">Aspiring Full Stack Web Developer</h3>
+
+                        <div id="aboutBio">
+                            <p>
+                                I am a passionate and motivated Information Technology student with a strong
+                                interest in web development. I enjoy building responsive and user-friendly
+                                websites and applications using modern web technologies.
+                            </p>
+
+                            <p>
+                                Currently, I am focusing on strengthening my skills in both frontend and backend
+                                development by working on real-world projects. These projects help me understand
+                                how complete applications are designed, developed, and deployed.
+                            </p>
+
+                            <p>
+                                I believe in continuous learning and improving myself every day. I am always
+                                excited to explore new technologies, solve problems, and take on challenges
+                                that help me grow as a developer.
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Profile image -->
+                    <div class="about-image">
+                        <img 
+                            src="images/profile.jpeg" 
+                            alt="Sudarshan Lande smiling in professional portrait"
+                            class="profile-image"
+                            loading="lazy"
+                            width="400" 
+                            height="400"
+                        >
                     </div>
                 </div>
-                <div class="about-image">
-                    <div class="image-placeholder">
-                        <span>Profile Image</span>
+
+                <!-- Key details / facts -->
+                <div class="about-details">
+                    <div class="detail-card">
+                        <h3>Education</h3>
+                        <p>Bachelor of Information Technology</p>
+                        <p class="text-muted">DYPCOE, Expected 2027</p>
+                    </div>
+
+                    <div class="detail-card">
+                        <h3>Experience</h3>
+                        <p>Web Development Learner</p>
+                        <p class="text-muted">Hands-on project-based learning</p>
+                    </div>
+
+                    <div class="detail-card">
+                        <h3>Location</h3>
+                        <p>Pune, Maharashtra, India</p>
+                        <p class="text-muted">Open to remote opportunities</p>
                     </div>
                 </div>
-            </div>
 
-            <div class="about-details">
-                <div class="detail-card">
-                    <h3>Education</h3>
-                    <p>Bachelor's in Information Technology</p>
-                    <p class="text-muted">University Name, Year</p>
-                </div>
-                <div class="detail-card">
-                    <h3>Experience</h3>
-                    <p>Learner of Web Development</p>
-                    <p class="text-muted">Building scalable applications</p>
-                </div>
-                <div class="detail-card">
-                    <h3>Location</h3>
-                    <p>Available for Remote Work</p>
-                    <p class="text-muted">Open to opportunities</p>
-                </div>
+                <!-- Social Links -->
+                <section class="social-links-section">
+                    <h3>Connect With Me</h3>
+                    <div class="social-links" id="aboutSocial">
+                        <a href="https://github.com/SudarshanLande123" target="_blank" rel="noopener noreferrer" class="social-link">
+                            GitHub
+                        </a>
+                        <a href="https://www.linkedin.com/in/sudarshan-lande-535a382a4/" target="_blank" rel="noopener noreferrer" class="social-link">
+                            LinkedIn
+                        </a>
+                    </div>
+                </section>
             </div>
-
-            <div class="social-links-section">
-                <h3>Connect With Me</h3>
-                <div class="social-links" id="aboutSocial">
-                    <!-- Social links will be dynamically inserted -->
-                </div>
-            </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <p>&copy; <span id="currentYear"></span> surajbhakare190@gmail.com . All rights reserved.</p>
+            <p>&copy; <span id="currentYear"></span> Sudarshan Lande. All rights reserved.</p>
         </div>
     </footer>
 
     <script src="js/main.js"></script>
     <script src="js/about.js"></script>
-</body>
 
+</body>
 </html>

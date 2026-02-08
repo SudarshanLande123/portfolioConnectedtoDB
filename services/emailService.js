@@ -1,10 +1,10 @@
 const nodemailer = require('nodemailer');
 
 const createTransporter = () => {
-  return nodemailer.createTransporter({
+  return nodemailer.createTransport({
     host: process.env.EMAIL_HOST,
-    port: process.env.EMAIL_PORT || 587,
-    secure: process.env.EMAIL_PORT == 465,
+    port: Number(process.env.EMAIL_PORT) || 587,
+    secure: Number(process.env.EMAIL_PORT) === 465,
     auth: {
       user: process.env.EMAIL_USER,
       pass: process.env.EMAIL_PASSWORD,
@@ -32,7 +32,8 @@ const sendContactEmail = async (contactData) => {
     };
 
     const info = await transporter.sendMail(mailOptions);
-    console.log('Email sent: ', info.messageId);
+    console.log('Email sent:', info.messageId);
+
     return { success: true, messageId: info.messageId };
   } catch (error) {
     console.error('Error sending email:', error);
@@ -40,6 +41,4 @@ const sendContactEmail = async (contactData) => {
   }
 };
 
-module.exports = {
-  sendContactEmail,
-};
+module.exports = { sendContactEmail };

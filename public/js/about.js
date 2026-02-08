@@ -8,7 +8,7 @@ document.addEventListener('DOMContentLoaded', async () => {
         const aboutBio = document.getElementById('aboutBio');
         const aboutSocial = document.getElementById('aboutSocial');
 
-        if (aboutName) aboutName.textContent = profile.name || 'Your Name';
+        if (aboutName) aboutName.textContent = profile.name || 'Sudarshan Lande';
         if (aboutTitle) aboutTitle.textContent = profile.title || 'Full Stack Developer';
         if (aboutBio) {
             aboutBio.innerHTML = `<p>${(profile.bio || 'A passionate developer...').replace(/\n/g, '</p><p>')}</p>`;
