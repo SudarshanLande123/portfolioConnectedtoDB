@@ -66,7 +66,7 @@ Portfolio/
 │   ├── skills.html
 │   ├── projects.html
 │   └── contact.html
-├── .env.example
+├── .env
 ├── .gitignore
 ├── package.json
 ├── server.js
